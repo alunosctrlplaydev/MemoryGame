@@ -3,37 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jogo da Memoria</title>
-    <link rel="stylesheet" href="../src/css/board.css">
-    <link rel="stylesheet" href="../src/css/main.css">
+    <title>Jogo da Memória</title>
+
+    <link rel="stylesheet" href="css/board.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <script src="scripts/board.js" defer></script>
+    <script src="scripts/card.js" defer></script>
     <script src="scripts/main.js" defer></script>
 </head>
 <body>
-    <template id="cardtemplate">
+    <template id="cardTemplate">
         <div class="flip-card">
             <div class="flip-card-inner">
                 <div class="flip-card-front"></div>
-                <div class="flip-card-back"><img src="" alt=""></div>
+                <div class="flip-card-back">
+                    <img src="https://placehold.co/250x250" />
+                </div>
             </div>
         </div>
     </template>
-    <div id="board" class="hidden"></div>
 
-    <!-- #menu>h1{memoria do heroi}+.container>select#numCards+button#start{start}-->>
-    <div id="menu">
-        <h1>memoria do heroi</h1>
+    <div id="board" class=""></div>
+
+    <div id="menu" class="hidden">
+        <h1>Memória do herói</h1>
         <div class="container">
-            <select name="" id="numCards"></select>
-            <button id="start">start</button></div>
-    </div>
-<!--#menu>.container>h1{menu heroi}+button#restart{reiniciar}+.img>img#heroimage-->
-    <div id="menu">
-        <div class="container">
-            <h1>menu heroi</h1>
-            <button id="restart">reiniciar</button>
-            <div class="img"><img src="" alt="" id="heroimage"></div>
+            <select name="numCards" id="numCards"></select>
+            <button id="start">start</button>
         </div>
     </div>
-     
 </body>
 </html>
