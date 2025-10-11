@@ -5,7 +5,7 @@ class CardManager{
     constructor(factory){
         this.urlFactory = factory;
     }
-
+    //teste
     
     generateCard(heroNumber){}
     
