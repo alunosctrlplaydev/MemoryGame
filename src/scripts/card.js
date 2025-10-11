@@ -6,7 +6,7 @@ class CardManager{
         this.urlFactory = factory;
     }
 
-    
+    //teste
     generateCard(heroNumber){}
     
     onClick(event){
