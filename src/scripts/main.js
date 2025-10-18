@@ -3,9 +3,9 @@ function urlBuilder(){}
 let card = new CardManager(urlBuilder);
 let board = new BoardMananer('board', 50, card);
 
-let select = document.getElementById('numCards');
-let menu = document.getElementById('menu');
-let start = document.getElementById('start');
+let select = document.getElementById('numCards')
+let menu = document.getElementById('menu')
+let start = document.getElementById('start')
 
 for (let i = 4; i <= 10; i += 2) {
     let n = i*i;
